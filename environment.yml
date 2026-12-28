@@ -1,0 +1,10 @@
+name: gt
+channels:
+  - conda-forge
+dependencies:
+  - graph-tool=4.7
+  - matplotlib
+  - networkx
+  - ipykernel
+  - numpy
+  - pandas
